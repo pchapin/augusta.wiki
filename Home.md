@@ -12,7 +12,8 @@ appropriate subpage.
 * [ISO/IEC JTC1/SC22/WG9 (Ada)](http://www.open-std.org/jtc1/sc22/wg9/)
 * [Ada 2012 Reference Manual](http://www.ada-auth.org/standards/ada12.html)
 * [Ada Semantic Interface Specification (ASIS)](http://www.sigada.org/wg/asiswg/)
-* [GNAT GPL](http://libre.adacore.com/)
+* [GNAT Community](http://www.adacore.com/community)
+* [libadalang](https://github.com/AdaCore/libadalang)
 
 ### Scala
 
@@ -22,7 +23,7 @@ appropriate subpage.
 * [Graph for Scala](http://www.scala-graph.org/)
 * [ScalaTest](http://www.scalatest.org/)
 * [Scalaz](https://github.com/scalaz/scalaz)
-* [Kiama](http://code.google.com/p/kiama/)
+* [Kiama](https://bitbucket.org/inkytonik/kiama)
 
 ### LLVM
 
