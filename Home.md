@@ -23,7 +23,7 @@ appropriate subpage.
 * [Graph for Scala](http://www.scala-graph.org/)
 * [ScalaTest](http://www.scalatest.org/)
 * [Scalaz](https://github.com/scalaz/scalaz)
-* [Kiama](https://bitbucket.org/inkytonik/kiama)
+* [Kiama](https://github.com/inkytonik/kiama)
 
 ### LLVM
 
