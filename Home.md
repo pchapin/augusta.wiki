@@ -5,15 +5,17 @@ providing links to resources and other such things. When Augusta actually has us
 of this page is likely to change to be more user oriented with contributor resources moved to an
 appropriate subpage.
 
+
 ## Links
 
 ### Ada
 
+* [Ada Programming Language](https://ada-lang.io/)
+* [GetAda](https://www.getada.dev/)
 * [ISO/IEC JTC1/SC22/WG9 (Ada)](http://www.open-std.org/jtc1/sc22/wg9/)
 * [Ada 2012 Reference Manual](http://www.ada-auth.org/standards/ada12.html)
-* [Ada Semantic Interface Specification (ASIS)](http://www.sigada.org/wg/asiswg/)
-* [GNAT Community](http://www.adacore.com/community)
-* [libadalang](https://github.com/AdaCore/libadalang)
+* [Ada 2022 Reference Manual](http://www.ada-auth.org/standards/ada22.html)
+* [Libadalang](https://github.com/AdaCore/libadalang)
 
 ### Scala
 
@@ -22,13 +24,25 @@ appropriate subpage.
 * [ANTLR API Documentation](http://www.antlr.org/api/index.html)
 * [Graph for Scala](http://www.scala-graph.org/)
 * [ScalaTest](http://www.scalatest.org/)
-* [Scalaz](https://github.com/scalaz/scalaz)
+* [Cats](https://typelevel.org/cats/)
+* [Cats Effect](https://github.com/typelevel/cats-effect)
+* [Functional Programming Strategies](https://scalawithcats.com/)
 * [Kiama](https://github.com/inkytonik/kiama)
+
+### Build/Development Tools
+
+* [SBT](https://www.scala-sbt.org/)
+* [Visual Studio Code](https://code.visualstudio.com/)
+* [IntelliJ IDEA](https://www.jetbrains.com/idea/)
+* [Alire](https://alire.ada.dev/)
+
+### reStructuredText
+
+* [Sphinx](https://www.sphinx-doc.org/en/master/)
 
 ### LLVM
 
 * [LLVM](http://llvm.org/)
-* [Scala LLVM Emitter Module](http://code.google.com/p/slem/): A library for generating LLVM IR. This library is old (2010) and appears abandoned. It depends on Kiama.
 * [Scala+LLVM](http://greedy.github.io/scala-llvm/)
 
 ### Various
