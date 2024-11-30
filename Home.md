@@ -40,6 +40,7 @@ appropriate subpage.
 
 * [Sphinx](https://www.sphinx-doc.org/en/master/)
 * [reStructuredText Usage](https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html)
+* [reStructuredText Reference](https://docutils.sourceforge.io/rst.html)
 
 ### LLVM
 
