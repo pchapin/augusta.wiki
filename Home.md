@@ -39,6 +39,7 @@ appropriate subpage.
 ### reStructuredText
 
 * [Sphinx](https://www.sphinx-doc.org/en/master/)
+* [reStructuredText Usage](https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html)
 
 ### LLVM
 
