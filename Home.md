@@ -1,8 +1,8 @@
 # Augusta Wiki
 
-This is the Augusta wiki. Right now its primary purpose is to support Augusta contributors by
-providing links to resources and other such things. When Augusta actually has users the nature
-of this page is likely to change to be more user oriented with contributor resources moved to an
+This is the Augusta wiki. Its primary purpose is to support Augusta/AGC contributors by
+providing links to resources and other such things. When Augusta/AGC has users, the nature
+of this page is likely to change to be more user-oriented, with contributor resources moved to an
 appropriate subpage.
 
 
@@ -13,7 +13,6 @@ appropriate subpage.
 * [Ada Programming Language](https://ada-lang.io/)
 * [GetAda](https://www.getada.dev/)
 * [ISO/IEC JTC1/SC22/WG9 (Ada)](http://www.open-std.org/jtc1/sc22/wg9/)
-* [Ada 2012 Reference Manual](http://www.ada-auth.org/standards/ada12.html)
 * [Ada 2022 Reference Manual](http://www.ada-auth.org/standards/ada22.html)
 * [Libadalang](https://github.com/AdaCore/libadalang)
 
@@ -26,8 +25,9 @@ appropriate subpage.
 * [ScalaTest](http://www.scalatest.org/)
 * [Cats](https://typelevel.org/cats/)
 * [Cats Effect](https://github.com/typelevel/cats-effect)
-* [Functional Programming Strategies](https://scalawithcats.com/)
+* [Functional Programming Strategies](https://scalawithcats.com/) (Scala with Cats)
 * [Kiama](https://github.com/inkytonik/kiama)
+* [FastParse](https://com-lihaoyi.github.io/fastparse/)
 
 ### Build/Development Tools
 
@@ -35,6 +35,7 @@ appropriate subpage.
 * [Visual Studio Code](https://code.visualstudio.com/)
 * [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 * [Alire](https://alire.ada.dev/)
+* [Bazel](https://bazel.build/)
 
 ### reStructuredText
 
