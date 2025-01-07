@@ -12,10 +12,12 @@ appropriate subpage.
 
 * [Ada Programming Language](https://ada-lang.io/)
 * [GetAda](https://www.getada.dev/)
+* [LEARN.ADACORE.COM](https://learn.adacore.com/) (Ada Tutorial from AdaCore)
 * [Ada Quality and Style Guide](https://ada-lang.io/docs/style-guide/Ada_Style_Guide)
 * [Ada Rapporteur Group (ARG)](https://arg.adaic.org/)
 * [Ada 2022 Reference Manual](https://ada-rapporteur-group.github.io/ARM/Ada_2022/RM-TOC.html)
 * [Libadalang](https://github.com/AdaCore/libadalang)
+* [AdaCore](https://www.adacore.com/) (Commercial vendor of Ada-related tools)
 
 ### Scala
 
