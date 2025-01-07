@@ -12,8 +12,9 @@ appropriate subpage.
 
 * [Ada Programming Language](https://ada-lang.io/)
 * [GetAda](https://www.getada.dev/)
-* [ISO/IEC JTC1/SC22/WG9 (Ada)](http://www.open-std.org/jtc1/sc22/wg9/)
-* [Ada 2022 Reference Manual](http://www.ada-auth.org/standards/ada22.html)
+* [Ada Quality and Style Guide](https://ada-lang.io/docs/style-guide/Ada_Style_Guide)
+* [Ada Rapporteur Group (ARG)](https://arg.adaic.org/)
+* [Ada 2022 Reference Manual](https://ada-rapporteur-group.github.io/ARM/Ada_2022/RM-TOC.html)
 * [Libadalang](https://github.com/AdaCore/libadalang)
 
 ### Scala
@@ -21,21 +22,21 @@ appropriate subpage.
 * [Scala Programming Language](http://www.scala-lang.org/)
 * [ANTLR Parser Generator](http://www.antlr.org/)
 * [ANTLR API Documentation](http://www.antlr.org/api/index.html)
+* [FastParse](https://com-lihaoyi.github.io/fastparse/)
 * [Graph for Scala](http://www.scala-graph.org/)
 * [ScalaTest](http://www.scalatest.org/)
 * [Cats](https://typelevel.org/cats/)
 * [Cats Effect](https://github.com/typelevel/cats-effect)
 * [Functional Programming Strategies](https://scalawithcats.com/) (Scala with Cats)
 * [Kiama](https://github.com/inkytonik/kiama)
-* [FastParse](https://com-lihaoyi.github.io/fastparse/)
 
 ### Build/Development Tools
 
-* [SBT](https://www.scala-sbt.org/)
+* [SBT](https://www.scala-sbt.org/) (A build tool and package manager for Scala)
 * [Visual Studio Code](https://code.visualstudio.com/)
 * [IntelliJ IDEA](https://www.jetbrains.com/idea/)
-* [Alire](https://alire.ada.dev/)
-* [Bazel](https://bazel.build/)
+* [Alire](https://alire.ada.dev/) (A build tool and package manager for Ada)
+* [Bazel](https://bazel.build/) (A general build tool and package manager (for Augusta?))
 
 ### reStructuredText
 
